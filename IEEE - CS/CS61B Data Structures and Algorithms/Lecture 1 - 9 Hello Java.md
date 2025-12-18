@@ -113,9 +113,9 @@
 
 JVM 看到要调用 `praise(Animal)` 方法
 检查 `a` 的实际类型是 `Dog`
- 在 `Dog` 类中查找是否**重写(override)**了 `praise(Animal)` 方法
+ 在 `Dog` 类中查找是否**重写(override) 了 `praise(Animal)` 方法
 `Dog` 类没有重写，只有重载的 `praise(Dog)` → 这是不同的方法签名
-调用接口的默认实现
+调用接口的默认实现**
 
 
 ![[Pasted image 20251014143821.png]]
