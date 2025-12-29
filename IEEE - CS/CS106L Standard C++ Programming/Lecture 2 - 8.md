@@ -2,6 +2,8 @@
 ## Lecture 2 Types And Structs
 
 
+g++ -static-libstdc++ -std=c++20 "...cpp" -o main
+
 interpreter -- 解释器，运行
 complier -- 编译成 exe 可执行文件
 

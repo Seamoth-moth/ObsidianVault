@@ -4,39 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "615ac59059b8e28e",
+        "id": "92a3ada9aa130df4",
         "type": "tabs",
         "children": [
           {
-            "id": "0c0dd5c10f3fbf3f",
+            "id": "81cf3643f106f8cb",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CS106L Standard C++ Programming/Lecture 9 - 17.md",
+                "file": "数学分析I (荣誉)/期末复习总结.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lecture 9 - 17"
-            }
-          },
-          {
-            "id": "4f937e444fdd06ba",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CS188 Introduction to Artificial Intelligence/Lecture 5 - 6  Games.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Lecture 5 - 6  Games"
+              "title": "期末复习总结"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -129,12 +114,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "CS70 Discrete Math and Probability Theory/Lecture 5.md",
+                "file": "安装软件演化史.md",
                 "linksCollapsed": true,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Lecture 5 的出链列表"
+              "title": "安装软件演化史 的出链列表"
             }
           },
           {
@@ -158,13 +143,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "CS188 Introduction to Artificial Intelligence/Lecture 5 - 6  Games.md",
+                "file": "数学分析I (荣誉)/期末复习总结.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Lecture 5 - 6  Games 的大纲"
+              "title": "期末复习总结 的大纲"
             }
           },
           {
@@ -198,54 +183,54 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "4f937e444fdd06ba",
+  "active": "81cf3643f106f8cb",
   "lastOpenFiles": [
-    "CS106L Standard C++ Programming/Images/Pasted image 20251218110500.png",
-    "CS106L Standard C++ Programming/Images/Pasted image 20251218085453.png",
-    "CS106L Standard C++ Programming/Images/Pasted image 20251218084753.png",
-    "CS106L Standard C++ Programming/Images/Pasted image 20251218084735.png",
-    "CS106L Standard C++ Programming/Images/Pasted image 20251218083706.png",
-    "CS106L Standard C++ Programming/Images/Pasted image 20251218083622.png",
-    "CS106L Standard C++ Programming/Images/Pasted image 20251218083256.png",
-    "CS106L Standard C++ Programming/Images/Pasted image 20251218083236.png",
-    "CS106L Standard C++ Programming/Images/Pasted image 20251218083205.png",
-    "CS106L Standard C++ Programming/Images/Pasted image 20251218082129.png",
-    "CS106L Standard C++ Programming/Images/Pasted image 20251218082010.png",
-    "CS106L Standard C++ Programming/Lecture 9 - 17.md",
-    "CS188 Introduction to Artificial Intelligence/Lecture 5 - 6  Games.md",
-    "CS188 Introduction to Artificial Intelligence/Lecture 1- 4  Search Problems.md",
+    "数学分析I (荣誉)/Images/Pasted image 20251229193549.png",
+    "数学分析I (荣誉)/Images/Pasted image 20251229193521.png",
+    "数学分析I (荣誉)/Images/Pasted image 20251229193243.png",
+    "数学分析I (荣誉)/Images/Pasted image 20251229192528.png",
+    "数学分析I (荣誉)/Images/Pasted image 20251229192517.png",
+    "数学分析I (荣誉)/Images/Pasted image 20251229191712.png",
+    "数学分析I (荣誉)/Images/Pasted image 20251229191654.png",
+    "数学分析I (荣誉)/Images/Pasted image 20251229191639.png",
+    "数学分析I (荣誉)/Images/Pasted image 20251229191622.png",
+    "数学分析I (荣誉)/Images/Pasted image 20251229190354.png",
+    "数学分析I (荣誉)/Images/Pasted image 20251229185044.png",
+    "CS61B Data Structures and Algorithms/Lecture 29 - 39 Software Engineering and Algorithms.md",
+    "数学分析I (荣誉)/期末复习总结.md",
     "CS106L Standard C++ Programming/Lecture 2 - 8.md",
-    "CS61B Data Structures and Algorithms/Lecture 20 - 28 Dta Structures II.md",
-    "CS61B Data Structures and Algorithms/Lecture 10 - 19 Data Structures I.md",
-    "CS61B Data Structures and Algorithms/Lecture 1 - 9 Hello Java.md",
-    "安装软件演化史.md",
-    "CS106L Standard C++ Programming/Images",
-    "CS188 Introduction to Artificial Intelligence/Lecture 23 - 25 Reinforced Learning.md",
-    "CS106L Standard C++ Programming",
-    "未命名.md",
-    "CS188 Introduction to Artificial Intelligence/Lecture 17 - 18 Utility, decision Network and Markov Decision Process.md",
     "CS188 Introduction to Artificial Intelligence/Lecture 10 - 13 Probability & Bayesian Networks.md",
+    "数学分析I (荣誉)/Lesson5.md",
+    "数学分析I (荣誉)/Lesson7 函数的连续性，间断点 & 黎曼函数.md",
+    "线性代数 I/期末复习总结.md",
+    "OI/入门 & 算法基础.md",
+    "线性代数 Linear algebra/丘维声 简明线性代数/Chapter3 线性方程组的进一步理论.md",
+    "线性代数 Linear algebra/丘维声 简明线性代数/Chapter4 矩阵的运算.md",
+    "线性代数 Linear algebra/丘维声 简明线性代数/Chapter1  线性方程组.md",
+    "安装软件演化史.md",
+    "OI/Images",
+    "OI",
+    "CS106B Programming Abstractions in C++/Lecture.md",
     "CS188 Introduction to Artificial Intelligence/Lecture 19 - 22 Machine Learning And Neural Network.md",
+    "CS188 Introduction to Artificial Intelligence/Lecture 17 - 18 Utility, decision Network and Markov Decision Process.md",
     "CS188 Introduction to Artificial Intelligence/Lecture 14 - 16 Markov Models.md",
-    "NP问题/NP问题.md",
-    "NP问题/目前已经取得的进展.md",
-    "CS70 Discrete Math and Probability Theory/Lecture 5 - 12 Graphs, Modular, Polynomials and Secreting.md",
+    "CS188 Introduction to Artificial Intelligence/Lecture 23 - 25 Reinforced Learning.md",
+    "CS188 Introduction to Artificial Intelligence/Lecture 5 - 6  Games.md",
+    "CS188 Introduction to Artificial Intelligence/Lecture 7 - 9 Logic and Knowledge-based Agent.md",
+    "CS188 Introduction to Artificial Intelligence/Lecture 1- 4  Search Problems.md",
+    "美赛/未命名.md",
+    "MIT 6.100L Intruduction to CS and programming using python/Lecture Notes.md",
+    "美赛/Image",
+    "美赛",
+    "MIT 6.092 Introduction To Programming In Java/Lecture 1- 7.md",
+    "CS61B Data Structures and Algorithms/Lecture 10 - 19 Data Structures I.md",
+    "CS61B Data Structures and Algorithms/Lecture 20 - 28 Dta Structures II.md",
+    "CS106B Programming Abstractions in C++/Images",
+    "CS106B Programming Abstractions in C++",
+    "CS106L Standard C++ Programming/Images",
+    "CS106L Standard C++ Programming",
     "未命名 2.base",
     "未命名 1.base",
-    "未命名.base",
-    "实用工具.md",
-    "离散数学/Lesson3 命题逻辑可满足性求解算法.md",
-    "离散数学/其他.md",
-    "离散数学/Images",
-    "CS188 Introduction to Artificial Intelligence/Lecture 7 - 9 Logic and Knowledge-based Agent.md",
-    "CS70 Discrete Math and Probability Theory/Lecture 21 - 24 Continuous Probability.md",
-    "CS70 Discrete Math and Probability Theory/Lecture 16 - 20 Moving on to probability.md",
-    "CS61A Structure and Interpretation of Computer Programs/Lectrue8-19  Recursion  & Data Abstraction & data type & lists & containers & Generators & Iterators & classes.md",
-    "今天学了什么？.md",
-    "CS188 Introduction to Artificial Intelligence/Images",
-    "CS188 Introduction to Artificial Intelligence",
-    "新建文件夹",
-    "CS70 Discrete Math and Probability Theory/notes/19 Geometric and Poisson Distributions.pdf",
     "未命名.canvas"
   ]
 }
