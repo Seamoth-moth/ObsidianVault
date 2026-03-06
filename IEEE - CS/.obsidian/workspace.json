@@ -4,24 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "f607251ee6e53269",
+        "id": "19f2f26b81b610b8",
         "type": "tabs",
         "children": [
           {
-            "id": "7e9ae11b5be81cda",
+            "id": "f80542dc9d9ae16b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "数学分析II (荣誉)/未命名.md",
+                "file": "面向人工智能的线性代数/子空间的直和.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "未命名"
+              "title": "子空间的直和"
+            }
+          },
+          {
+            "id": "aad6399ec4594184",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "大学物理 (荣誉)/备忘录.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "备忘录"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -94,7 +109,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "数学分析I (荣誉)/期末复习总结.md",
+                "file": "OI/红黑树删除问题.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +119,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "期末复习总结 的反向链接列表"
+              "title": "红黑树删除问题 的反向链接列表"
             }
           },
           {
@@ -113,12 +128,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "数学分析I (荣誉)/期末复习总结.md",
+                "file": "OI/红黑树删除问题.md",
                 "linksCollapsed": true,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "期末复习总结 的出链列表"
+              "title": "红黑树删除问题 的出链列表"
             }
           },
           {
@@ -142,13 +157,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "OI/进阶 I.md",
+                "file": "OI/红黑树删除问题.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "进阶 I 的大纲"
+              "title": "红黑树删除问题 的大纲"
             }
           },
           {
@@ -184,52 +199,51 @@
   },
   "active": "d23a48b7f919fffc",
   "lastOpenFiles": [
-    "OI/进阶 I.md",
-    "数学分析II (荣誉)/未命名.md",
-    "数学分析II (荣誉)",
+    "大学物理 (荣誉)/Images/Pasted image 20260306121655.png",
+    "面向人工智能的线性代数/子空间的直和.md",
+    "大学物理 (荣誉)/备忘录.md",
+    "大学物理 (荣誉)/Images",
+    "数学分析II (荣誉)/多元函数的极限与连续.md",
+    "大学物理 (荣誉)",
+    "大学物理.md",
+    "程序设计/测试脚本的使用.md",
+    "Pasted image 20260306092537.png",
+    "OI/红黑树删除问题.md",
+    "程序设计/Images",
+    "程序设计",
+    "OI/LCA 问题.md",
+    "面向人工智能的线性代数/Images/Pasted image 20260305191005.png",
+    "面向人工智能的线性代数/Images/Pasted image 20260305190954.png",
+    "面向人工智能的线性代数/Images/Pasted image 20260305190940.png",
+    "面向人工智能的线性代数/Images",
+    "OI/Images/Pasted image 20260305184205.png",
+    "OI/DP（动态规划）.md",
+    "面向人工智能的线性代数",
     "OI/入门 & 算法基础.md",
+    "OI/进阶 I.md",
+    "安装软件演化史.md",
+    "OI/字符串.md",
+    "数学分析II (荣誉)/Images/Pasted image 20260304103503.png",
+    "数学分析II (荣誉)/Images",
+    "CS61B Data Structures and Algorithms/Lecture 20 - 28 Dta Structures II.md",
+    "CS61B Data Structures and Algorithms/Lecture 29 - 39 Software Engineering and Algorithms.md",
+    "CS61B Data Structures and Algorithms.zip",
+    "CS61B Data Structures and Algorithms/Lecture 10 - 19 Data Structures I.md",
+    "线性代数 I/Lesson1.md",
+    "线性代数 I/Chapter1 线性方程组与矩阵.md",
+    "线性代数 Linear algebra/资料.md",
+    "OI/Images/Pasted image 20260302081457.png",
+    "数学分析II (荣誉)",
     "OI/Images/锐角三角形图示.jpg",
     "OI/Images/锐角三角形图示.jpg.~tmp",
     "OI/数据结构.md",
     "OI/数学.md",
-    "OI/DP（动态规划）.md",
-    "安装软件演化史.md",
-    "CS61B Data Structures and Algorithms/Lecture 10 - 19 Data Structures I.md",
-    "CS61B Data Structures and Algorithms/Lecture 20 - 28 Dta Structures II.md",
     "OI/Images/Pasted image 20260210183016.png",
     "CS188 Introduction to Artificial Intelligence/Lecture 19 - 22 Machine Learning And Neural Network.md",
     "CS188 Introduction to Artificial Intelligence/Lecture 17 - 18 Utility, decision Network and Markov Decision Process.md",
     "NP问题/目前已经取得的进展.md",
     "离散数学/期末复习总结.md",
     "线性代数 I/期末复习总结.md",
-    "计算导论/期末复习总结.md",
-    "实用工具.md",
-    "今天学了什么？.md",
-    "计算导论/Images/Pasted image 20260106222644.png",
-    "计算导论/Images/Pasted image 20260106222328.png",
-    "计算导论/Images/Pasted image 20260106222251.png",
-    "计算导论/Images/Pasted image 20260106222153.png",
-    "计算导论/Images/Pasted image 20260106222034.png",
-    "计算导论/Images/Pasted image 20260106221919.png",
-    "计算导论/Images/Pasted image 20260106221702.png",
-    "计算导论/Images/Pasted image 20260106221540.png",
-    "计算导论/Images/实用工具.md",
-    "计算导论/Images/今天学了什么？.md",
-    "计算导论/Images/安装软件演化史.md",
-    "计算导论/Images",
-    "计算导论/新建文件夹",
-    "数学分析I (荣誉)/期末复习总结.md",
-    "CS61B Data Structures and Algorithms/Lecture 29 - 39 Software Engineering and Algorithms.md",
-    "CS106L Standard C++ Programming/Lecture 2 - 8.md",
-    "CS188 Introduction to Artificial Intelligence/Lecture 10 - 13 Probability & Bayesian Networks.md",
-    "数学分析I (荣誉)/Lesson5.md",
-    "数学分析I (荣誉)/Lesson7 函数的连续性，间断点 & 黎曼函数.md",
-    "OI/Images",
-    "OI",
-    "美赛/Image",
-    "美赛",
-    "CS106B Programming Abstractions in C++/Images",
-    "CS106B Programming Abstractions in C++",
     "未命名.canvas"
   ]
 }
