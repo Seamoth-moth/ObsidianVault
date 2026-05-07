@@ -4,39 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "19f2f26b81b610b8",
+        "id": "6365905dcace7dbd",
         "type": "tabs",
         "children": [
           {
-            "id": "f80542dc9d9ae16b",
+            "id": "5e9854e9c4b37637",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "面向人工智能的线性代数/子空间的直和.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "子空间的直和"
-            }
-          },
-          {
-            "id": "aad6399ec4594184",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "大学物理 (荣誉)/备忘录.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "备忘录"
+              "title": "新标签页"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -93,7 +74,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 293.5
+    "width": 293.5,
+    "collapsed": true
   },
   "right": {
     "id": "c731e946af3e1563",
@@ -109,7 +91,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "OI/红黑树删除问题.md",
+                "file": "OI/板子题/Tarjan 算法， 点双联通分量，边双联通分量.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -119,7 +101,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "红黑树删除问题 的反向链接列表"
+              "title": "Tarjan 算法， 点双联通分量，边双联通分量 的反向链接列表"
             }
           },
           {
@@ -128,12 +110,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "OI/红黑树删除问题.md",
+                "file": "OI/板子题/Tarjan 算法， 点双联通分量，边双联通分量.md",
                 "linksCollapsed": true,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "红黑树删除问题 的出链列表"
+              "title": "Tarjan 算法， 点双联通分量，边双联通分量 的出链列表"
             }
           },
           {
@@ -157,13 +139,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "OI/红黑树删除问题.md",
+                "file": "面向人工智能的线性代数/矩阵的分解.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "红黑树删除问题 的大纲"
+              "title": "矩阵的分解 的大纲"
             }
           },
           {
@@ -197,53 +179,53 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "d23a48b7f919fffc",
+  "active": "5e9854e9c4b37637",
   "lastOpenFiles": [
-    "大学物理 (荣誉)/Images/Pasted image 20260306121655.png",
-    "面向人工智能的线性代数/子空间的直和.md",
-    "大学物理 (荣誉)/备忘录.md",
-    "大学物理 (荣誉)/Images",
-    "数学分析II (荣誉)/多元函数的极限与连续.md",
-    "大学物理 (荣誉)",
-    "大学物理.md",
+    "OI/板子题/AC 自动机.md",
+    "大学物理 (荣誉)/第 7 章 狭义相对论.md",
+    "大学物理 (荣誉)/Images/Pasted image 20260507111029.png",
+    "大学物理 (荣誉)/Images/Pasted image 20260507111020.png",
+    "大学物理 (荣誉)/Images/Pasted image 20260507110814.png",
+    "大学物理 (荣誉)/Images/Pasted image 20260507104450.png",
+    "大学物理 (荣誉)/Images/Pasted image 20260507103710.png",
+    "大学物理 (荣誉)/Images/Pasted image 20260507103648.png",
+    "大学物理 (荣誉)/Images/Pasted image 20260507103638.png",
+    "大学物理 (荣誉)/Images/Pasted image 20260507103511.png",
+    "大学物理 (荣誉)/Images/Pasted image 20260507103503.png",
+    "大学物理 (荣誉)/Images/Pasted image 20260507103344.png",
+    "OI/板子题/扩展欧几里得算法.md",
+    "OI/OI 错题本.md",
+    "OI/OI 题目思路.md",
+    "OI/经典例题/AT_agc012_e [AGC012E] Camel and Oases.md",
+    "数学分析II (荣誉)/12. 曲线积分和曲面积分.md",
+    "OI/经典例题/P5369 [PKUSC2018] 最大前缀和.md",
+    "面向人工智能的线性代数/矩阵的分解.md",
+    "面向人工智能的线性代数/Chapter 4 范数理论.md",
+    "面向人工智能的线性代数/Chapter 5 梯度矩阵.md",
     "程序设计/测试脚本的使用.md",
-    "Pasted image 20260306092537.png",
-    "OI/红黑树删除问题.md",
-    "程序设计/Images",
-    "程序设计",
-    "OI/LCA 问题.md",
-    "面向人工智能的线性代数/Images/Pasted image 20260305191005.png",
-    "面向人工智能的线性代数/Images/Pasted image 20260305190954.png",
-    "面向人工智能的线性代数/Images/Pasted image 20260305190940.png",
-    "面向人工智能的线性代数/Images",
-    "OI/Images/Pasted image 20260305184205.png",
-    "OI/DP（动态规划）.md",
-    "面向人工智能的线性代数",
-    "OI/入门 & 算法基础.md",
-    "OI/进阶 I.md",
-    "安装软件演化史.md",
-    "OI/字符串.md",
-    "数学分析II (荣誉)/Images/Pasted image 20260304103503.png",
-    "数学分析II (荣誉)/Images",
-    "CS61B Data Structures and Algorithms/Lecture 20 - 28 Dta Structures II.md",
-    "CS61B Data Structures and Algorithms/Lecture 29 - 39 Software Engineering and Algorithms.md",
-    "CS61B Data Structures and Algorithms.zip",
-    "CS61B Data Structures and Algorithms/Lecture 10 - 19 Data Structures I.md",
-    "线性代数 I/Lesson1.md",
-    "线性代数 I/Chapter1 线性方程组与矩阵.md",
-    "线性代数 Linear algebra/资料.md",
-    "OI/Images/Pasted image 20260302081457.png",
-    "数学分析II (荣誉)",
-    "OI/Images/锐角三角形图示.jpg",
-    "OI/Images/锐角三角形图示.jpg.~tmp",
-    "OI/数据结构.md",
-    "OI/数学.md",
-    "OI/Images/Pasted image 20260210183016.png",
-    "CS188 Introduction to Artificial Intelligence/Lecture 19 - 22 Machine Learning And Neural Network.md",
-    "CS188 Introduction to Artificial Intelligence/Lecture 17 - 18 Utility, decision Network and Markov Decision Process.md",
-    "NP问题/目前已经取得的进展.md",
-    "离散数学/期末复习总结.md",
-    "线性代数 I/期末复习总结.md",
+    "电路理论/Chapter5 动态电路的时域分析.md",
+    "数学分析II (荣誉)/10.2 曲线和曲面 条件极值.md",
+    "OI/板子题/期望最长上升子序列 (杨氏矩阵， 钩子函数).md",
+    "OI/板子题/求负元.md",
+    "数学分析II (荣誉)/11. 重积分.md",
+    "数学分析II (荣誉)/2026春学科营数分期中讲座题目（含手写笔记）.pdf",
+    "数学分析II (荣誉)/常微分方程复习.pdf",
+    "数学分析II (荣誉)/期中复习.md",
+    "电路理论/Chapter1 基本概念和基本规律.md",
+    "电路理论/作业：基本回路矩阵 与 基本割集矩阵.md",
+    "数学分析II (荣誉)/2026春学科营数分期中讲座-题目.pdf",
+    "数学分析II (荣誉)/2026春学科营数分期中讲座-讲义.pdf",
+    "数学分析II (荣誉)/10.1 多元函数的微分和偏导.md",
+    "数学分析II (荣誉)/9. 多元函数的极限与连续.md",
+    "OI/经典例题/P2473 [SCOI2008] 奖励关.md",
+    "OI/经典例题/P2831 [NOIP 2016 提高组] 愤怒的小鸟.md",
+    "高等数学 北大 李忠 周建莹/Chapter9 常微分方程.md",
+    "数学分析II (荣誉)/55be2e3159e6998cb45facffed3984fb.par.temp",
+    "数学分析II (荣誉)/3631e095687c15c6a7a4d6c07a066075.par.temp",
+    "数学分析II (荣誉)/f9337bff0cc37e320773d9002fa8a3ef.par.temp",
+    "数学分析II (荣誉)/常微分方程复习.pdf.wxdownload",
+    "未命名 1.base",
+    "未命名.base",
     "未命名.canvas"
   ]
 }
