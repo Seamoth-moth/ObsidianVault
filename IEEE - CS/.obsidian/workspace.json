@@ -4,20 +4,53 @@
     "type": "split",
     "children": [
       {
-        "id": "6365905dcace7dbd",
+        "id": "c5d4246d0ea708d6",
         "type": "tabs",
         "children": [
           {
-            "id": "5e9854e9c4b37637",
+            "id": "38eace38cbff21e8",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "OI/OI 错题本.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "OI 错题本"
+            }
+          },
+          {
+            "id": "5a9ba35c0848730d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "OI/板子题/网络流.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "网络流"
+            }
+          },
+          {
+            "id": "66c22eb496e9ab0c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "OI/板子题/负环.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "负环"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -49,7 +82,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#include",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -110,12 +143,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "OI/板子题/Tarjan 算法， 点双联通分量，边双联通分量.md",
+                "file": "数字电子技术/Chapter 9 Counters.md",
                 "linksCollapsed": true,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Tarjan 算法， 点双联通分量，边双联通分量 的出链列表"
+              "title": "Chapter 9 Counters 的出链列表"
             }
           },
           {
@@ -139,13 +172,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "面向人工智能的线性代数/矩阵的分解.md",
+                "file": "OI/板子题/网络流.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "矩阵的分解 的大纲"
+              "title": "网络流 的大纲"
             }
           },
           {
@@ -163,8 +196,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -179,53 +211,54 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "5e9854e9c4b37637",
+  "active": "5a9ba35c0848730d",
   "lastOpenFiles": [
-    "OI/板子题/AC 自动机.md",
-    "大学物理 (荣誉)/第 7 章 狭义相对论.md",
-    "大学物理 (荣誉)/Images/Pasted image 20260507111029.png",
-    "大学物理 (荣誉)/Images/Pasted image 20260507111020.png",
-    "大学物理 (荣誉)/Images/Pasted image 20260507110814.png",
-    "大学物理 (荣誉)/Images/Pasted image 20260507104450.png",
-    "大学物理 (荣誉)/Images/Pasted image 20260507103710.png",
-    "大学物理 (荣誉)/Images/Pasted image 20260507103648.png",
-    "大学物理 (荣誉)/Images/Pasted image 20260507103638.png",
-    "大学物理 (荣誉)/Images/Pasted image 20260507103511.png",
-    "大学物理 (荣誉)/Images/Pasted image 20260507103503.png",
-    "大学物理 (荣誉)/Images/Pasted image 20260507103344.png",
-    "OI/板子题/扩展欧几里得算法.md",
     "OI/OI 错题本.md",
-    "OI/OI 题目思路.md",
-    "OI/经典例题/AT_agc012_e [AGC012E] Camel and Oases.md",
-    "数学分析II (荣誉)/12. 曲线积分和曲面积分.md",
-    "OI/经典例题/P5369 [PKUSC2018] 最大前缀和.md",
-    "面向人工智能的线性代数/矩阵的分解.md",
-    "面向人工智能的线性代数/Chapter 4 范数理论.md",
-    "面向人工智能的线性代数/Chapter 5 梯度矩阵.md",
-    "程序设计/测试脚本的使用.md",
+    "OI/板子题/负环.md",
+    "OI/板子题/网络流.md",
+    "OI/经典例题/P5445 [APIO2019] 路灯.md",
+    "OI/经典例题/P4630 [APIO2018] 铁人两项（圆方树）.md",
+    "OI/经典例题/P2839 [国家集训队] middle.md",
+    "OI/板子题/全局二分.md",
+    "安装软件演化史.md",
+    "大学物理 (荣誉)/第 9 章 热力学平衡态.md",
+    "大学物理 (荣誉)/第 10 章 热力学定律.md",
+    "大学物理 (荣誉)/第 6 章 刚体力学基础.md",
+    "大学物理 (荣誉)/Images/Pasted image 20260630121428.png",
+    "大学物理 (荣誉)/Images/Pasted image 20260630121416.png",
+    "大学物理 (荣誉)/Images/Pasted image 20260630121407.png",
+    "大学物理 (荣誉)/Images/Pasted image 20260630121358.png",
+    "大学物理 (荣誉)/Images/Pasted image 20260629201131.png",
+    "大学物理 (荣誉)/Images/Pasted image 20260629201046.png",
+    "大学物理 (荣誉)/Images/Pasted image 20260629200849.png",
+    "大学物理 (荣誉)/Images/Pasted image 20260629100911.png",
+    "大学物理 (荣誉)/Images/Pasted image 20260630121523.png",
+    "大学物理 (荣誉)/第 8 章 机械波.md",
+    "大学物理 (荣誉)/第 7 章 振动力学基础.md",
+    "大学物理 (荣誉)/第 5 章 动量与角动量.md",
+    "大学物理 (荣誉)/第 4 章 动能定理和机械能守恒定律.md",
+    "大学物理 (荣誉)/第 3 章 狭义相对论.md",
+    "大学物理 (荣誉)/第 2 章 质点动力学.md",
+    "Pasted image 20260630121523.png",
+    "大学物理 (荣誉)/科里奥利力.md",
+    "OI/板子题/P3380 【模板】树套树.md",
+    "OI/板子题/未命名",
+    "大学物理 (荣誉)/第 1 章 质点运动学.md",
+    "大学物理 (荣誉)/备忘录.md",
+    "电路理论/Chapter6 动态电路的复频域分析.md",
+    "电路理论/对偶电路.md",
     "电路理论/Chapter5 动态电路的时域分析.md",
-    "数学分析II (荣誉)/10.2 曲线和曲面 条件极值.md",
-    "OI/板子题/期望最长上升子序列 (杨氏矩阵， 钩子函数).md",
-    "OI/板子题/求负元.md",
-    "数学分析II (荣誉)/11. 重积分.md",
-    "数学分析II (荣誉)/2026春学科营数分期中讲座题目（含手写笔记）.pdf",
+    "电路理论/Chapter3 电路定理.md",
+    "电路理论/Chapter10 非正弦周期稳态电路分析.md",
     "数学分析II (荣誉)/常微分方程复习.pdf",
-    "数学分析II (荣誉)/期中复习.md",
-    "电路理论/Chapter1 基本概念和基本规律.md",
-    "电路理论/作业：基本回路矩阵 与 基本割集矩阵.md",
-    "数学分析II (荣誉)/2026春学科营数分期中讲座-题目.pdf",
     "数学分析II (荣誉)/2026春学科营数分期中讲座-讲义.pdf",
-    "数学分析II (荣誉)/10.1 多元函数的微分和偏导.md",
-    "数学分析II (荣誉)/9. 多元函数的极限与连续.md",
-    "OI/经典例题/P2473 [SCOI2008] 奖励关.md",
-    "OI/经典例题/P2831 [NOIP 2016 提高组] 愤怒的小鸟.md",
-    "高等数学 北大 李忠 周建莹/Chapter9 常微分方程.md",
+    "数学分析II (荣誉)/2026春学科营数分期中讲座-题目.pdf",
+    "数学分析II (荣誉)/2026春学科营数分期中讲座题目（含手写笔记）.pdf",
+    "OI/经典例题/未命名",
     "数学分析II (荣誉)/55be2e3159e6998cb45facffed3984fb.par.temp",
     "数学分析II (荣誉)/3631e095687c15c6a7a4d6c07a066075.par.temp",
     "数学分析II (荣誉)/f9337bff0cc37e320773d9002fa8a3ef.par.temp",
     "数学分析II (荣誉)/常微分方程复习.pdf.wxdownload",
-    "未命名 1.base",
-    "未命名.base",
     "未命名.canvas"
   ]
 }
