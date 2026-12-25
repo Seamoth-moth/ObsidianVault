@@ -4,17 +4,41 @@
     "type": "split",
     "children": [
       {
-        "id": "4787924290b9f351",
+        "id": "3ff2d4dd54ecbcde",
         "type": "tabs",
         "children": [
           {
-            "id": "7cf773ab46cfb648",
+            "id": "c96ba17d7f975763",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "简历大纲.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "简历大纲"
+            }
+          },
+          {
+            "id": "a796d0cc6ae66cee",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "线性规划与凸优化/Chapter9 牛顿法及其变体.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Chapter9 牛顿法及其变体"
             }
           }
         ]
@@ -76,7 +100,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 293.5
+    "width": 293.5,
+    "collapsed": true
   },
   "right": {
     "id": "c731e946af3e1563",
@@ -111,7 +136,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "OI/板子题/数学/KKT 定理与凸优化问题.md",
+                "file": "OI/OI 错题本.md",
                 "linksCollapsed": true,
                 "unlinkedCollapsed": true
               },
@@ -140,7 +165,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "OI/OI 错题本.md",
+                "file": "线性规划与凸优化/Chapter10 Interior Point Method 内点法.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -180,53 +205,54 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "d23a48b7f919fffc",
+  "active": "c96ba17d7f975763",
   "lastOpenFiles": [
+    "CS106B Programming Abstractions in C++/Lecture.md",
+    "简历大纲.md",
+    "线性规划与凸优化/Chapter10 Interior Point Method 内点法.md",
+    "线性规划与凸优化/Images/Pasted image 20261225150721.png",
+    "线性规划与凸优化/Images/Pasted image 20261225150401.png",
+    "线性规划与凸优化/Images/Pasted image 20261225150241.png",
+    "线性规划与凸优化/Images/Pasted image 20261225143048.png",
+    "线性规划与凸优化/Images/Pasted image 20261225143040.png",
+    "线性规划与凸优化/Images/Pasted image 20261225141824.png",
+    "线性规划与凸优化/Images/Pasted image 20261225141728.png",
+    "线性规划与凸优化/Images/Pasted image 20261225140454.png",
+    "线性规划与凸优化/Images/Pasted image 20261225134732.png",
+    "线性规划与凸优化/Images/Pasted image 20261225134356.png",
+    "线性规划与凸优化/Chapter9 牛顿法及其变体.md",
+    "今天学了什么？.md",
+    "CS188 Introduction to Artificial Intelligence/Lecture 23 - 25 Reinforced Learning.md",
+    "CS188 Introduction to Artificial Intelligence/Lecture 19 - 22 Machine Learning And Neural Network.md",
+    "CS188 Introduction to Artificial Intelligence/Lecture 17 - 18 Utility, decision Network and Markov Decision Process.md",
+    "CS188 Introduction to Artificial Intelligence/Lecture 14 - 16 Markov Models.md",
+    "CS188 Introduction to Artificial Intelligence/Lecture 10 - 13 Probability & Bayesian Networks.md",
+    "CS188 Introduction to Artificial Intelligence/Lecture 7 - 9 Logic and Knowledge-based Agent.md",
+    "CS188 Introduction to Artificial Intelligence/Lecture 5 - 6  Games.md",
+    "线性规划与凸优化/Chapter8 梯度下降算法变体.md",
+    "线性规划与凸优化/Chapter7 Gradient Decent.md",
     "OI/OI 错题本.md",
-    "OI/板子题/杂项/莫队.md",
-    "OI/Images/Pasted image 20261019134655.png",
-    "OI/板子题/常见 OI 技巧/分块.md",
-    "OI/板子题/数学/FFT NTT 快速傅里叶变换 快速模数变换.md",
-    "OI/Images/Pasted image 20261018233304.png",
-    "OI/板子题/计算几何/极角排序.md",
-    "OI/Images/Pasted image 20261018112124.png",
-    "OI/板子题/数学/KKT 定理与凸优化问题.md",
-    "OI/板子题/计算几何",
-    "OI/板子题/jisu.md",
-    "OI/Images/Pasted image 20261016173519.png",
     "OI/OI 题目思路.md",
-    "OI/板子题/数学/类欧几里得算法.md",
-    "OI/Images/Pasted image 20261016104302.png",
-    "OI/Images/Pasted image 20261016104010.png",
-    "OI/板子题/图论/树链刨分.md",
-    "OI/板子题/数据结构/李超线段树.md",
-    "OI/板子题/数学/拟阵.md",
-    "OI/板子题/图论/Prufer 序列.md",
-    "OI/板子题/数学/康拖展开.md",
-    "Pasted image 20261013085727.png",
-    "OI/板子题/数据结构/单侧递归修改线段树 (楼教主线段树).md",
-    "OI/Images/Pasted image 20261012195112.png",
-    "OI/Images/Pasted image 20261012195048.png",
-    "安装软件演化史.md",
-    "编译 cpp 文件.md",
-    "OI/板子题/数学/扩展欧拉定理.md",
-    "OI/备忘录.md",
-    "OI/板子题/字符串/字符串自动机.md",
-    "OI/DP（动态规划）.md",
-    "OI/数学.md",
-    "OI/进阶 I.md",
-    "OI/入门 & 算法基础.md",
-    "OI/板子题/数据结构/笛卡尔树.md",
-    "OI/Images/Pasted image 20260923232601.png",
+    "线性规划与凸优化/Chapter6 拉格朗日定理与 KKT 定理.md",
+    "线性规划与凸优化/Images/Pasted image 20261222102046.png.md",
+    "Pasted image 20261222102046.png.md",
+    "线性规划与凸优化/Chapter5 QP & QCQP.md",
+    "线性规划与凸优化/Chapter1 回顾与导论.md",
+    "线性规划与凸优化/Chapter3 Convex Optimization Problems.md",
+    "线性规划与凸优化/Chapter2 Convex Sets.md",
+    "线性规划与凸优化/Chapter4 LP And the Simplex Method.md",
+    "线性规划与凸优化/Images",
+    "线性规划与凸优化",
+    "概率与统计/第七章 参数估计.md",
+    "OI/板子题/字符串/字符串哈希.md",
+    "概率与统计/images",
+    "概率与统计",
+    "大学物理 (荣誉) II/Images",
+    "大学物理 (荣誉) II/新建文件夹",
+    "大学物理 (荣誉) II",
+    "OI/板子题/计算几何",
     "OI/板子题/标准库技巧",
     "未命名.base",
-    "未命名.canvas",
-    "OI/板子题/博弈论",
-    "OI/板子题/动态规划",
-    "OI/板子题/数据结构",
-    "OI/板子题/数学",
-    "OI/板子题/杂项",
-    "OI/板子题/常见 OI 技巧",
-    "OI/板子题/字符串"
+    "未命名.canvas"
   ]
 }
